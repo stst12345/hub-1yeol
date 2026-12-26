@@ -91,13 +91,13 @@ def main():
         check("모바일: '운영 블로그' 문구 0건", page.evaluate("document.body.innerText.includes('운영 블로그')") is False)
         check("모바일: 탭 라벨 '도움이 되는 블로그'", page.locator('.tab[data-filter="blog"] span').first.inner_text().strip() == "도움이 되는 블로그", page.locator('.tab[data-filter="blog"] span').first.inner_text().strip())
         check("모바일: 섹션 제목 '도움이 되는 블로그'", "도움이 되는 블로그" in page.locator("#g-blog").inner_text(), page.locator("#g-blog").inner_text().strip())
-        check("모바일: 카드 링크 *.1yeol.com 29개 유지", page.evaluate("Array.from(document.querySelectorAll('a.card[href]')).filter(a=>a.href.includes('1yeol.com')).length") == 29,
+        check("모바일: 카드 링크 *.1yeol.com 31개 유지", page.evaluate("Array.from(document.querySelectorAll('a.card[href]')).filter(a=>a.href.includes('1yeol.com')).length") == 31,
               page.evaluate("Array.from(document.querySelectorAll('a.card[href]')).filter(a=>a.href.includes('1yeol.com')).length"))
         check("모바일: og:site_name", page.evaluate("document.querySelector('meta[property=\"og:site_name\"]').content") == "모두의 도구함", page.evaluate("document.querySelector('meta[property=\"og:site_name\"]').content"))
-        check("모바일: 카드 31개 렌더", page.locator(".card").count() == 31, page.locator(".card").count())
+        check("모바일: 카드 33개 렌더", page.locator(".card").count() == 33, page.locator(".card").count())
         check("모바일: 그룹 4개", page.locator(".group").count() == 4)
-        check("모바일: 전체 표시 카드 31", visible_card_count(page) == 31, visible_card_count(page))
-        check("모바일: 결과 카운트", page.locator("#resultCount").inner_text().strip() == "31개", page.locator("#resultCount").inner_text().strip())
+        check("모바일: 전체 표시 카드 33", visible_card_count(page) == 33, visible_card_count(page))
+        check("모바일: 결과 카운트", page.locator("#resultCount").inner_text().strip() == "33개", page.locator("#resultCount").inner_text().strip())
         check("모바일: 가로 스크롤 없음", page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"),
               page.evaluate("[document.documentElement.scrollWidth, window.innerWidth]"))
         page.screenshot(path=os.path.join(ATT, "hub-preview-mobile-v2.png"), full_page=True)
@@ -106,16 +106,16 @@ def main():
         # 필터: 커뮤니티·테스트
         page.locator('.tab[data-filter="fun"]').click()
         page.wait_for_timeout(150)
-        check("모바일: 필터 fun → 카드 7", visible_card_count(page) == 7, visible_card_count(page))
+        check("모바일: 필터 fun → 카드 8", visible_card_count(page) == 8, visible_card_count(page))
         check("모바일: 필터 fun → 그룹 fun만", visible_groups(page) == ["fun"], visible_groups(page))
-        check("모바일: 필터 fun → 카운트", page.locator("#resultCount").inner_text().strip() == "7개", page.locator("#resultCount").inner_text().strip())
+        check("모바일: 필터 fun → 카운트", page.locator("#resultCount").inner_text().strip() == "8개", page.locator("#resultCount").inner_text().strip())
         check("모바일: 필터 fun → aria-selected", page.locator('.tab[data-filter="fun"]').get_attribute("aria-selected") == "true")
         page.screenshot(path=os.path.join(SHOTS, "mobile-filter-fun.png"))
 
         # 필터: 돈·금융·복지
         page.locator('.tab[data-filter="money"]').click()
         page.wait_for_timeout(100)
-        check("모바일: 필터 money → 카드 9", visible_card_count(page) == 9, visible_card_count(page))
+        check("모바일: 필터 money → 카드 10", visible_card_count(page) == 10, visible_card_count(page))
 
         # 검색 (필터 money 상태에서 입력 → 전체로 자동 전환)
         page.locator("#searchInput").fill("로또")
@@ -136,7 +136,7 @@ def main():
         page.screenshot(path=os.path.join(SHOTS, "mobile-empty.png"))
         page.locator("#emptyReset").click()
         page.wait_for_timeout(120)
-        check("모바일: 전체 보기 → 카드 31", visible_card_count(page) == 31, visible_card_count(page))
+        check("모바일: 전체 보기 → 카드 33", visible_card_count(page) == 33, visible_card_count(page))
         check("모바일: 검색어 초기화", page.locator("#searchInput").input_value() == "")
 
         # 영문 검색도 동작하는지
@@ -156,7 +156,7 @@ def main():
         check("모바일: EN 화면에 '1yeol' 0건", page.evaluate("document.body.innerText.toLowerCase().includes('1yeol')") is False)
         check("모바일: EN 토글 → 탭 All", page.locator('.tab[data-filter="all"] span').first.inner_text().strip() == "All")
         check("모바일: EN 토글 → 카드명", page.locator('.card[data-id="tax"] .card-name').inner_text().strip() == "Year-End Tax Refund Calculator", page.locator('.card[data-id="tax"] .card-name').inner_text())
-        check("모바일: EN 토글 → 카운트", page.locator("#resultCount").inner_text().strip() == "31 results", page.locator("#resultCount").inner_text().strip())
+        check("모바일: EN 토글 → 카운트", page.locator("#resultCount").inner_text().strip() == "33 results", page.locator("#resultCount").inner_text().strip())
         check("모바일: EN 토글 → placeholder", page.locator("#searchInput").get_attribute("placeholder") == "Search: tax, lottery, QR…")
         check("모바일: EN 토글 → localStorage", page.evaluate("localStorage.getItem('hub_lang')") == "en")
         page.screenshot(path=os.path.join(SHOTS, "mobile-en.png"))
@@ -199,7 +199,7 @@ def main():
         dpage.on("pageerror", lambda e: derrors.append(str(e)))
         dpage.goto(base + "/", wait_until="networkidle")
         dpage.wait_for_timeout(300)
-        check("데스크톱: 카드 31", visible_card_count(dpage) == 31, visible_card_count(dpage))
+        check("데스크톱: 카드 33", visible_card_count(dpage) == 33, visible_card_count(dpage))
         grid_cols = dpage.evaluate("getComputedStyle(document.querySelector('.grid')).gridTemplateColumns.split(' ').length")
         check("데스크톱: 그리드 4열(1120px 기준)", grid_cols == 4, grid_cols)
         check("데스크톱: 가로 스크롤 없음", dpage.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"),
@@ -222,7 +222,7 @@ def main():
         check("/en/: 화면에 '1yeol' 텍스트 0건", epage.evaluate("document.body.innerText.toLowerCase().includes('1yeol')") is False)
         check("/en/: CSS·JS 로드(http)", epage.evaluate("getComputedStyle(document.querySelector('.hero')).borderRadius") != "0px", epage.evaluate("getComputedStyle(document.querySelector('.hero')).borderRadius"))
         check("/en/: 콘솔 에러 0", len(econsole) == 0, econsole)
-        check("/en/: 카드 31", epage.locator(".card").count() == 31)
+        check("/en/: 카드 33", epage.locator(".card").count() == 33)
 
         browser.close()
 

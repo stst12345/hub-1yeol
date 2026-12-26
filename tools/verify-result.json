@@ -41,9 +41,9 @@
       "detail": "📝\n도움이 되는 블로그"
     },
     {
-      "name": "모바일: 카드 링크 *.1yeol.com 29개 유지",
+      "name": "모바일: 카드 링크 *.1yeol.com 31개 유지",
       "ok": true,
-      "detail": "29"
+      "detail": "31"
     },
     {
       "name": "모바일: og:site_name",
@@ -51,9 +51,9 @@
       "detail": "모두의 도구함"
     },
     {
-      "name": "모바일: 카드 31개 렌더",
+      "name": "모바일: 카드 33개 렌더",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "name": "모바일: 그룹 4개",
@@ -61,14 +61,14 @@
       "detail": ""
     },
     {
-      "name": "모바일: 전체 표시 카드 31",
+      "name": "모바일: 전체 표시 카드 33",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "name": "모바일: 결과 카운트",
       "ok": true,
-      "detail": "31개"
+      "detail": "33개"
     },
     {
       "name": "모바일: 가로 스크롤 없음",
@@ -76,9 +76,9 @@
       "detail": "[390, 390]"
     },
     {
-      "name": "모바일: 필터 fun → 카드 7",
+      "name": "모바일: 필터 fun → 카드 8",
       "ok": true,
-      "detail": "7"
+      "detail": "8"
     },
     {
       "name": "모바일: 필터 fun → 그룹 fun만",
@@ -88,7 +88,7 @@
     {
       "name": "모바일: 필터 fun → 카운트",
       "ok": true,
-      "detail": "7개"
+      "detail": "8개"
     },
     {
       "name": "모바일: 필터 fun → aria-selected",
@@ -96,9 +96,9 @@
       "detail": ""
     },
     {
-      "name": "모바일: 필터 money → 카드 9",
+      "name": "모바일: 필터 money → 카드 10",
       "ok": true,
-      "detail": "9"
+      "detail": "10"
     },
     {
       "name": "모바일: 검색 '로또' → 카드 1",
@@ -131,9 +131,9 @@
       "detail": ""
     },
     {
-      "name": "모바일: 전체 보기 → 카드 31",
+      "name": "모바일: 전체 보기 → 카드 33",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "name": "모바일: 검색어 초기화",
@@ -183,7 +183,7 @@
     {
       "name": "모바일: EN 토글 → 카운트",
       "ok": true,
-      "detail": "31 results"
+      "detail": "33 results"
     },
     {
       "name": "모바일: EN 토글 → placeholder",
@@ -221,9 +221,9 @@
       "detail": "[]"
     },
     {
-      "name": "데스크톱: 카드 31",
+      "name": "데스크톱: 카드 33",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "name": "데스크톱: 그리드 4열(1120px 기준)",
@@ -271,14 +271,14 @@
       "detail": "[]"
     },
     {
-      "name": "/en/: 카드 31",
+      "name": "/en/: 카드 33",
       "ok": true,
       "detail": ""
     },
     {
       "name": "파일 index.html",
       "ok": true,
-      "detail": "58891"
+      "detail": "61694"
     },
     {
       "name": "파일 styles.css",
@@ -293,7 +293,7 @@
     {
       "name": "파일 en/index.html",
       "ok": true,
-      "detail": "57843"
+      "detail": "60625"
     },
     {
       "name": "파일 robots.txt",
@@ -313,7 +313,7 @@
     {
       "name": "파일 README.md",
       "ok": true,
-      "detail": "8489"
+      "detail": "9582"
     }
   ],
   "console": [],
@@ -401,6 +401,11 @@
         "cls": "card cat-money"
       },
       {
+        "href": "https://med.1yeol.com/",
+        "text": "🏥\n병원비노트\nNEW\n병원명 없이 증상·치료·본인부담금만 익명 공유, ",
+        "cls": "card cat-money"
+      },
+      {
         "href": "https://sajang.1yeol.com/",
         "text": "🗣️\n사장톡\nNEW\n자영업자·소상공인 익명 커뮤니티 — 수수료·세금·장",
         "cls": "card cat-fun"
@@ -433,6 +438,11 @@
       {
         "href": "https://grade.1yeol.com/",
         "text": "📊\n당신의 순위는?\n연봉·자산 10단계 티어와 결혼 등급 재미 지수 (",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://spell.1yeol.com/",
+        "text": "✏️\n맞춤법·단어 퀴즈\nNEW\n한국어 맞춤법 · English Spell",
         "cls": "card cat-fun"
       },
       {

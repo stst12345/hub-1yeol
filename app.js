@@ -5,9 +5,9 @@
   var META = {
     ko: {
       title: '모두의 도구함 — 무료 도구 & 돈 되는 금융 정보 | @o_fast82',
-      desc: '연말정산·청약·대출 계산기부터 커뮤니티·게임·업무 도구까지, 직접 만든 무료 웹서비스 24종과 krfinanceman 금융 정보를 한 화면에 모았어요. 가입·설치 없이 무료.',
+      desc: '연말정산·청약·대출 계산기부터 커뮤니티·게임·업무 도구까지, 직접 만든 무료 웹서비스 26종과 krfinanceman 금융 정보를 한 화면에 모았어요. 가입·설치 없이 무료.',
       ogTitle: '모두의 도구함 — 무료 도구 & 돈 되는 금융 정보',
-      ogDesc: '무료 계산기·커뮤니티·업무 도구 24종과 돈 되는 금융 정보를 한 곳에. @o_fast82가 직접 만든 무료 서비스 모음.',
+      ogDesc: '무료 계산기·커뮤니티·업무 도구 26종과 돈 되는 금융 정보를 한 곳에. @o_fast82가 직접 만든 무료 서비스 모음.',
       results: function (n) { return n + '개'; },
       unit: { money: '개', fun: '개', tools: '개', blog: '개' },
       themeDark: '다크 모드로 전환',
@@ -15,9 +15,9 @@
     },
     en: {
       title: 'Tool Hub — Free Tools & Money-Smart Finance | @o_fast82',
-      desc: '24 free web tools — tax, loan and housing calculators, communities, mini games and everyday utilities — plus money guides for Korea, all in one place. No sign-up needed.',
+      desc: '26 free web tools — tax, loan and housing calculators, communities, mini games and everyday utilities — plus money guides for Korea, all in one place. No sign-up needed.',
       ogTitle: 'Tool Hub — Free Tools & Money-Smart Finance',
-      ogDesc: '24 free web tools and money guides for Korea in one place — calculators, communities, games and everyday utilities built by @o_fast82.',
+      ogDesc: '26 free web tools and money guides for Korea in one place — calculators, communities, games and everyday utilities built by @o_fast82.',
       results: function (n) { return n + ' results'; },
       unit: { money: 'sites', fun: 'sites', tools: 'sites', blog: 'blogs' },
       themeDark: 'Switch to dark mode',
