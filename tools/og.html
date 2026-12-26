@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Noto Sans CJK KR", "Noto Sans KR", sans-serif;
+    background:
+      radial-gradient(700px 420px at 88% -10%, rgba(45, 212, 191, .38), transparent 62%),
+      radial-gradient(600px 380px at 0% 110%, rgba(59, 130, 246, .28), transparent 62%),
+      linear-gradient(135deg, #081a31 0%, #0d3450 58%, #0c5660 100%);
+    color: #f5f9ff; position: relative; padding: 58px 64px;
+    display: flex; flex-direction: column;
+  }
+  .grid-bg {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(ellipse at 72% 0%, #000 0%, transparent 72%);
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; position: relative; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .mark {
+    width: 54px; height: 54px; border-radius: 15px; display: grid; place-items: center;
+    background: linear-gradient(135deg, #2dd4bf, #0b1f3a 85%);
+    border: 1px solid rgba(255,255,255,.25);
+    font-family: Arial, sans-serif; font-weight: 800; font-size: 32px; color: #fff;
+  }
+  .brand-name { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; }
+  .brand-sub { font-size: 15px; font-weight: 800; letter-spacing: .14em; color: #9fc3d9; text-transform: uppercase; }
+  .handle {
+    padding: 11px 20px; border-radius: 999px; border: 1px solid rgba(255,255,255,.28);
+    background: rgba(255,255,255,.09); font-size: 22px; font-weight: 700;
+  }
+  h1 { position: relative; margin-top: 56px; font-size: 70px; line-height: 1.16; font-weight: 900; letter-spacing: -0.035em; }
+  h1 em { font-style: normal; color: #fcd9a8; }
+  .sub { position: relative; margin-top: 18px; font-size: 28px; color: #bdd0e4; font-weight: 500; }
+  .chips { position: relative; display: flex; gap: 10px; margin-top: auto; }
+  .chip {
+    padding: 13px 17px; border-radius: 16px; font-size: 20px; font-weight: 800;
+    white-space: nowrap; flex: 0 0 auto;
+    background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2);
+  }
+  .chip.gold { background: rgba(252,211,77,.16); border-color: rgba(252,211,77,.5); color: #fde4b4; }
+  .foot { position: relative; margin-top: 22px; font-size: 20px; color: #9fc3d9; letter-spacing: .02em; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="top">
+    <div class="brand"><div class="mark">🧰</div><div><div class="brand-name">모두의 도구함</div><div class="brand-sub">Tool Hub</div></div></div>
+    <div class="handle">Threads @o_fast82</div>
+  </div>
+  <h1>무료 도구 &amp; <em>돈 되는 금융 정보</em></h1>
+  <p class="sub">세금·대출 계산기부터 커뮤니티·게임·업무 도구까지 한 곳에 · 가입·설치 없음</p>
+  <div class="chips">
+    <div class="chip gold">💰 돈·금융·복지 9</div>
+    <div class="chip">🎮 커뮤니티·테스트 7</div>
+    <div class="chip">🧰 생활·업무 도구 8</div>
+    <div class="chip">📝 도움이 되는 블로그 7</div>
+  </div>
+  <div class="foot"><span>무료 웹서비스 24종 + 도움이 되는 블로그 7곳</span><span>Threads @o_fast82</span></div>
+</body>
+</html>

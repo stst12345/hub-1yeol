@@ -1,0 +1,525 @@
+{
+  "checks": [
+    {
+      "name": "og-image.png 생성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 제목",
+      "ok": true,
+      "detail": "모두의 도구함 — 무료 도구 & 돈 되는 금융 정보 | @o_fast82"
+    },
+    {
+      "name": "모바일: html lang=ko",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: h1",
+      "ok": true,
+      "detail": "무료 도구 & 돈 되는 금융 정보"
+    },
+    {
+      "name": "모바일: 화면에 '1yeol' 텍스트 0건",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "모바일: '운영 블로그' 문구 0건",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 탭 라벨 '도움이 되는 블로그'",
+      "ok": true,
+      "detail": "도움이 되는 블로그"
+    },
+    {
+      "name": "모바일: 섹션 제목 '도움이 되는 블로그'",
+      "ok": true,
+      "detail": "📝\n도움이 되는 블로그"
+    },
+    {
+      "name": "모바일: 카드 링크 *.1yeol.com 29개 유지",
+      "ok": true,
+      "detail": "29"
+    },
+    {
+      "name": "모바일: og:site_name",
+      "ok": true,
+      "detail": "모두의 도구함"
+    },
+    {
+      "name": "모바일: 카드 31개 렌더",
+      "ok": true,
+      "detail": "31"
+    },
+    {
+      "name": "모바일: 그룹 4개",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 전체 표시 카드 31",
+      "ok": true,
+      "detail": "31"
+    },
+    {
+      "name": "모바일: 결과 카운트",
+      "ok": true,
+      "detail": "31개"
+    },
+    {
+      "name": "모바일: 가로 스크롤 없음",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "모바일: 필터 fun → 카드 7",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "모바일: 필터 fun → 그룹 fun만",
+      "ok": true,
+      "detail": "['fun']"
+    },
+    {
+      "name": "모바일: 필터 fun → 카운트",
+      "ok": true,
+      "detail": "7개"
+    },
+    {
+      "name": "모바일: 필터 fun → aria-selected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 필터 money → 카드 9",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "모바일: 검색 '로또' → 카드 1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "모바일: 검색 '로또' → lotto 카드",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 검색 시 필터 all 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 카운트 1개",
+      "ok": true,
+      "detail": "1개"
+    },
+    {
+      "name": "모바일: 검색 '세금 환급' → tax 포함",
+      "ok": true,
+      "detail": "['tax']"
+    },
+    {
+      "name": "모바일: 결과 없음 → empty 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 전체 보기 → 카드 31",
+      "ok": true,
+      "detail": "31"
+    },
+    {
+      "name": "모바일: 검색어 초기화",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 영문 검색 'lotto' → 1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "모바일: EN 토글 → html lang=en",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: EN 토글 → 제목",
+      "ok": true,
+      "detail": "Tool Hub — Free Tools & Money-Smart Finance | @o_fast82"
+    },
+    {
+      "name": "모바일: EN 토글 → h1",
+      "ok": true,
+      "detail": "Free Tools & Money-Smart Finance"
+    },
+    {
+      "name": "모바일: EN 토글 → 탭 Helpful Blogs",
+      "ok": true,
+      "detail": "Helpful Blogs"
+    },
+    {
+      "name": "모바일: EN 화면에 '1yeol' 0건",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: EN 토글 → 탭 All",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: EN 토글 → 카드명",
+      "ok": true,
+      "detail": "Year-End Tax Refund Calculator"
+    },
+    {
+      "name": "모바일: EN 토글 → 카운트",
+      "ok": true,
+      "detail": "31 results"
+    },
+    {
+      "name": "모바일: EN 토글 → placeholder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: EN 토글 → localStorage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 새로고침 후 EN 유지",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: KR 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "모바일: 테마 토글 dark",
+      "ok": true,
+      "detail": "rgb(242, 245, 250) → rgb(8, 17, 32)"
+    },
+    {
+      "name": "모바일: 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "모바일: 페이지 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "데스크톱: 카드 31",
+      "ok": true,
+      "detail": "31"
+    },
+    {
+      "name": "데스크톱: 그리드 4열(1120px 기준)",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "데스크톱: 가로 스크롤 없음",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "데스크톱: 화면에 '1yeol' 텍스트 0건",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "데스크톱: 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "데스크톱: 페이지 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "/en/: 기본 EN",
+      "ok": true,
+      "detail": "Free Tools & Money-Smart Finance"
+    },
+    {
+      "name": "/en/: 화면에 '1yeol' 텍스트 0건",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/en/: CSS·JS 로드(http)",
+      "ok": true,
+      "detail": "22px"
+    },
+    {
+      "name": "/en/: 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "/en/: 카드 31",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "파일 index.html",
+      "ok": true,
+      "detail": "58891"
+    },
+    {
+      "name": "파일 styles.css",
+      "ok": true,
+      "detail": "20337"
+    },
+    {
+      "name": "파일 app.js",
+      "ok": true,
+      "detail": "9210"
+    },
+    {
+      "name": "파일 en/index.html",
+      "ok": true,
+      "detail": "57843"
+    },
+    {
+      "name": "파일 robots.txt",
+      "ok": true,
+      "detail": "67"
+    },
+    {
+      "name": "파일 sitemap.xml",
+      "ok": true,
+      "detail": "952"
+    },
+    {
+      "name": "파일 og-image.png",
+      "ok": true,
+      "detail": "380880"
+    },
+    {
+      "name": "파일 README.md",
+      "ok": true,
+      "detail": "8489"
+    }
+  ],
+  "console": [],
+  "pageerrors": [],
+  "links": {
+    "mobile_ko": [
+      {
+        "href": "http://127.0.0.1:8787/#directory",
+        "text": "본문 바로가기",
+        "cls": "skip-link"
+      },
+      {
+        "href": "http://127.0.0.1:8787/",
+        "text": "🧰\n모두의 도구함",
+        "cls": "brand"
+      },
+      {
+        "href": "https://www.threads.com/@o_fast82",
+        "text": "@\nThreads @o_fast82 팔로우\n↗",
+        "cls": "threads-link"
+      },
+      {
+        "href": "https://krfinanceman.com/2027%eb%85%84-1%ec%9b%94%eb%b6%80%ed%84%b0-%eb%8c%80%ec%b6%9c-%eb%98%90-%eb%a7%89%ed%9e%88%eb%82%98-dsr-%ec%86%8c%eb%93%9d%ec%82%b0%ec%a0%95%c2%b7%ec%a0%84%ec%84%b8%eb%8c%80%ec%b6%9c-%eb%b3%b4/",
+        "text": "최신 글\n2026.12.25\n2027년 1월부터 대출 또 막히나? DSR",
+        "cls": "fin-card fin-primary"
+      },
+      {
+        "href": "https://krfinanceman.com/%ec%8b%a4%ec%86%90%eb%b3%b4%ed%97%98-%eb%98%90-%ec%9d%b8%ec%83%81-%ec%a0%81%ec%9e%90-%ea%b5%ac%ec%a1%b0-%eb%88%84%ea%b0%80-%eb%a7%8c%eb%93%a4%ec%97%88%eb%82%98/",
+        "text": "핵심 글\n2026.12.21\n실손보험 또 인상? 적자 구조 누가 만들었나",
+        "cls": "fin-card"
+      },
+      {
+        "href": "https://krfinanceman.com/",
+        "text": "금융 정보 전체 보기\n대출·세금·보험·지원금 — krfinanceman.",
+        "cls": "fin-all"
+      },
+      {
+        "href": "https://krfinanceman.com/%ec%97%b0%eb%a7%90%ec%a0%95%ec%82%b0-%ea%b0%84%ec%86%8c%ed%99%94-%ec%9e%90%eb%a3%8c-%ec%a0%9c%ec%b6%9c-%eb%aa%a8%eb%a5%b4%eb%a9%b4-%ec%86%90%ed%95%b4/",
+        "text": "연말정산 간소화 자료 제출 모르면 손해!",
+        "cls": ""
+      },
+      {
+        "href": "https://tax.1yeol.com/",
+        "text": "🧾\n연말정산 계산기\n추천\n2026년 귀속 환급액·카드 황금비율·월세·연",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://cheongyak.1yeol.com/",
+        "text": "🏠\n청약·내집마련 진단기\n청약 가점·예치금·취득세·LTV/DSR 대출 ",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://salary.1yeol.com/",
+        "text": "💼\n연봉 실수령액 계산기\n연봉 실수령액·퇴직금·실업급여를 2026년 요",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://rent.1yeol.com/",
+        "text": "🔑\n전월세 전환율·전세안심 진단\n전월세 전환율·중개보수·전세보증 가입 ",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://car.1yeol.com/",
+        "text": "🚗\n자동차 세금 계산기\n취등록세·자동차세 연납·할부금, 2026년 세율",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://apt.1yeol.com/",
+        "text": "🏢\n아파트 실거래가·전세가율\n국토부 실거래가로 매매·전월세 시세와 전세",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://welfare.1yeol.com/",
+        "text": "🎁\n숨은 지원금·복지 찾기\n나이·지역·가구·직업만 고르면 받을 수 있는",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://biz.1yeol.com/",
+        "text": "🏪\n사업자 안심조회·지원금\n국세청 사업자 진위 조회와 소상공인·창업 지",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://lotto.1yeol.com/",
+        "text": "🍀\n로또 번호 생성기\n클릭 한 번으로 6/45 행운의 번호 뽑기\n바로가",
+        "cls": "card cat-money"
+      },
+      {
+        "href": "https://sajang.1yeol.com/",
+        "text": "🗣️\n사장톡\nNEW\n자영업자·소상공인 익명 커뮤니티 — 수수료·세금·장",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://pick.1yeol.com/",
+        "text": "⚖️\n픽! 결정소\nA vs B 고민을 1초 투표로 사람들에게 물어보기\n바",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://rank.1yeol.com/",
+        "text": "🏆\n티어 메이커\n드래그로 S~D 티어표 만들고 실시간 평균과 비교·PN",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://room.1yeol.com/",
+        "text": "🛋️\n핀룸\n인테리어 사진 속 가구를 + 핀으로 눌러 쿠팡 상품 찾기\n바",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://type.1yeol.com/",
+        "text": "🎭\n현실 밸런스 테스트\n직장인·소비·연애 현실 10문항으로 보는 내 캐",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://play.1yeol.com/",
+        "text": "🎯\n미니게임 허브\n반응속도·1~25 터치·기억력 게임 3종 + 실시간 ",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://grade.1yeol.com/",
+        "text": "📊\n당신의 순위는?\n연봉·자산 10단계 티어와 결혼 등급 재미 지수 (",
+        "cls": "card cat-fun"
+      },
+      {
+        "href": "https://unit.1yeol.com/",
+        "text": "🔄\n올인원 변환기\n환율·직구 사이즈·평수·요리 계량·시차까지 한 화면 ",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://focus.1yeol.com/",
+        "text": "⏱️\n몰입 타이머\n뽀모도로·백색소음 4종·오늘의 할 일 3줄 보드\n바로가",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://kw.1yeol.com/",
+        "text": "🔎\n키워드 황금비율 판독기\n월검색량·문서수·포화도 등급으로 틈새 키워드",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://pill.1yeol.com/",
+        "text": "💊\n약궁합 체크\n약·영양제를 담으면 병용금기·복용 간격을 신호등으로 판",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://trend.1yeol.com/",
+        "text": "📈\n유튜브 떡상 레이더\n조회수÷구독자 떡상 지수로 지금 터지는 한국 유",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://text.1yeol.com/",
+        "text": "🔤\n글자수 세기\n글자수·EUC-KR/UTF-8 바이트·원고지 매수·읽기",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://qr.1yeol.com/",
+        "text": "📱\nQR 코드 생성기\n광고 리다이렉트 없는 만료 없는 QR — PNG·",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://file.1yeol.com/",
+        "text": "🗂️\n파일다이어트\n사진 용량 줄이기·PNG↔JPG 변환·PDF 합치기,",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://krfinanceman.com/",
+        "text": "📰\n유용한 정보\n추천\n대출·세금·보험·지원금, 돈 되는 금융 정보를 쉽",
+        "cls": "card cat-blog"
+      },
+      {
+        "href": "https://01.1yeol.com/",
+        "text": "🧭\n생활정보\n생활 속 유용한 정보를 모아 정리한 블로그\n블로그 보기\n↗",
+        "cls": "card cat-blog"
+      },
+      {
+        "href": "https://02.1yeol.com/",
+        "text": "💡\n나만 아는 지식\n알아두면 쓸모 있는 지식과 팁\n블로그 보기\n↗",
+        "cls": "card cat-blog"
+      },
+      {
+        "href": "https://mukgomukgo.1yeol.com/",
+        "text": "🍳\n오늘도 먹고먹고\n먹거리·요리·맛집 이야기\n블로그 보기\n↗",
+        "cls": "card cat-blog"
+      },
+      {
+        "href": "https://likelihood.tistory.com/",
+        "text": "✍️\n경험과시간\n자영업·구글·경제 경험을 기록하는 티스토리\n블로그 보기\n",
+        "cls": "card cat-blog"
+      },
+      {
+        "href": "https://v.1yeol.com/",
+        "text": "📣\n이슈충\n세상의 사건사고와 이슈 소식을 빠르게\n블로그 보기\n↗",
+        "cls": "card cat-blog"
+      },
+      {
+        "href": "https://b.1yeol.com/",
+        "text": "💹\n금융맨\n주식·대출·금융·지원금 소식을 빠르게\n블로그 보기\n↗",
+        "cls": "card cat-blog"
+      },
+      {
+        "href": "https://www.threads.com/@o_fast82",
+        "text": "Threads @o_fast82 ↗",
+        "cls": ""
+      },
+      {
+        "href": "https://krfinanceman.com/",
+        "text": "krfinanceman.com ↗",
+        "cls": ""
+      }
+    ]
+  }
+}
