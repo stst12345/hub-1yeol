@@ -12,8 +12,9 @@
 - KR ↔ EN 인라인 i18n + `/en/` 정적 페이지(hreflang) — 해외 방문자는 `/`에서도 브라우저 언어로 자동 EN
 - 광고: 링크 버튼 사이 광고 **0개**. 하단 푸터 주석에만 AdSense 슬롯 가이드(`pub-3132562341790872`)
 
-> ⚠️ **아직 배포 안 함** — 배포 도메인(`hub.1yeol.com` vs `1yeol.com`) 결정 대기 중이라
-> DNS · Cloudflare 연결 · GitHub push 는 하지 않았습니다. 로컬 제작·검증·스크린샷까지만 완료.
+> ✅ **배포 완료 (2026-12-26)** — **https://hub.1yeol.com** (KR) · https://hub.1yeol.com/en/ (EN)
+> GitHub `stst12345/hub-1yeol` (public · main) → Cloudflare Pages `hub-1yeol` (Git 연결, 빌드 명령 없음, 루트 `/`) → 커스텀 도메인 `hub.1yeol.com` active.
+> 라이브 검증 28/28 PASS (`work/hub-1yeol-deploy/live-result.json`), 서치콘솔 사이트맵 제출 성공(2 URL)·`/` 색인 생성 요청 접수(2026-12-26).
 
 ## 폴더 구조
 
@@ -126,6 +127,6 @@ LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 tools/verify.p
 
 ## 남은 일 / 결정 대기
 
-- [ ] 배포 도메인 확정 (`hub.1yeol.com` vs `1yeol.com`) → 그때 `BASE` 등 교체 후 GitHub push·Cloudflare Pages 연결·커스텀 도메인·서치콘솔 제출
+- [x] 배포 도메인 확정: `hub.1yeol.com` → GitHub push·Cloudflare Pages 연결·커스텀 도메인·서치콘솔 제출 완료 (2026-12-26)
 - [ ] (선택) AdSense 새 슬롯 발급 시 푸터 주석 풀어 슬롯 삽입
 - [ ] (선택) 쓰레드 바이오 링크에 이 URL 연결
