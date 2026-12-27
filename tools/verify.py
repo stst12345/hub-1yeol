@@ -94,10 +94,10 @@ def main():
         check("모바일: 카드 링크 *.1yeol.com 31개 유지", page.evaluate("Array.from(document.querySelectorAll('a.card[href]')).filter(a=>a.href.includes('1yeol.com')).length") == 31,
               page.evaluate("Array.from(document.querySelectorAll('a.card[href]')).filter(a=>a.href.includes('1yeol.com')).length"))
         check("모바일: og:site_name", page.evaluate("document.querySelector('meta[property=\"og:site_name\"]').content") == "모두의 도구함", page.evaluate("document.querySelector('meta[property=\"og:site_name\"]').content"))
-        check("모바일: 카드 33개 렌더", page.locator(".card").count() == 33, page.locator(".card").count())
+        check("모바일: 카드 34개 렌더", page.locator(".card").count() == 34, page.locator(".card").count())
         check("모바일: 그룹 4개", page.locator(".group").count() == 4)
-        check("모바일: 전체 표시 카드 33", visible_card_count(page) == 33, visible_card_count(page))
-        check("모바일: 결과 카운트", page.locator("#resultCount").inner_text().strip() == "33개", page.locator("#resultCount").inner_text().strip())
+        check("모바일: 전체 표시 카드 34", visible_card_count(page) == 34, visible_card_count(page))
+        check("모바일: 결과 카운트", page.locator("#resultCount").inner_text().strip() == "34개", page.locator("#resultCount").inner_text().strip())
         check("모바일: 가로 스크롤 없음", page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"),
               page.evaluate("[document.documentElement.scrollWidth, window.innerWidth]"))
         page.screenshot(path=os.path.join(ATT, "hub-preview-mobile-v2.png"), full_page=True)
@@ -136,7 +136,7 @@ def main():
         page.screenshot(path=os.path.join(SHOTS, "mobile-empty.png"))
         page.locator("#emptyReset").click()
         page.wait_for_timeout(120)
-        check("모바일: 전체 보기 → 카드 33", visible_card_count(page) == 33, visible_card_count(page))
+        check("모바일: 전체 보기 → 카드 34", visible_card_count(page) == 34, visible_card_count(page))
         check("모바일: 검색어 초기화", page.locator("#searchInput").input_value() == "")
 
         # 영문 검색도 동작하는지
@@ -156,7 +156,7 @@ def main():
         check("모바일: EN 화면에 '1yeol' 0건", page.evaluate("document.body.innerText.toLowerCase().includes('1yeol')") is False)
         check("모바일: EN 토글 → 탭 All", page.locator('.tab[data-filter="all"] span').first.inner_text().strip() == "All")
         check("모바일: EN 토글 → 카드명", page.locator('.card[data-id="tax"] .card-name').inner_text().strip() == "Year-End Tax Refund Calculator", page.locator('.card[data-id="tax"] .card-name').inner_text())
-        check("모바일: EN 토글 → 카운트", page.locator("#resultCount").inner_text().strip() == "33 results", page.locator("#resultCount").inner_text().strip())
+        check("모바일: EN 토글 → 카운트", page.locator("#resultCount").inner_text().strip() == "34 results", page.locator("#resultCount").inner_text().strip())
         check("모바일: EN 토글 → placeholder", page.locator("#searchInput").get_attribute("placeholder") == "Search: tax, lottery, QR…")
         check("모바일: EN 토글 → localStorage", page.evaluate("localStorage.getItem('hub_lang')") == "en")
         page.screenshot(path=os.path.join(SHOTS, "mobile-en.png"))
@@ -199,7 +199,7 @@ def main():
         dpage.on("pageerror", lambda e: derrors.append(str(e)))
         dpage.goto(base + "/", wait_until="networkidle")
         dpage.wait_for_timeout(300)
-        check("데스크톱: 카드 33", visible_card_count(dpage) == 33, visible_card_count(dpage))
+        check("데스크톱: 카드 34", visible_card_count(dpage) == 34, visible_card_count(dpage))
         grid_cols = dpage.evaluate("getComputedStyle(document.querySelector('.grid')).gridTemplateColumns.split(' ').length")
         check("데스크톱: 그리드 4열(1120px 기준)", grid_cols == 4, grid_cols)
         check("데스크톱: 가로 스크롤 없음", dpage.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"),
@@ -222,7 +222,7 @@ def main():
         check("/en/: 화면에 '1yeol' 텍스트 0건", epage.evaluate("document.body.innerText.toLowerCase().includes('1yeol')") is False)
         check("/en/: CSS·JS 로드(http)", epage.evaluate("getComputedStyle(document.querySelector('.hero')).borderRadius") != "0px", epage.evaluate("getComputedStyle(document.querySelector('.hero')).borderRadius"))
         check("/en/: 콘솔 에러 0", len(econsole) == 0, econsole)
-        check("/en/: 카드 33", epage.locator(".card").count() == 33)
+        check("/en/: 카드 34", epage.locator(".card").count() == 34)
 
         browser.close()
 
