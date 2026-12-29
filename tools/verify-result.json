@@ -41,9 +41,9 @@
       "detail": "📝\n도움이 되는 블로그"
     },
     {
-      "name": "모바일: 카드 링크 *.1yeol.com 31개 유지",
+      "name": "모바일: 카드 링크 *.1yeol.com 33개 유지",
       "ok": true,
-      "detail": "31"
+      "detail": "33"
     },
     {
       "name": "모바일: og:site_name",
@@ -51,9 +51,9 @@
       "detail": "모두의 도구함"
     },
     {
-      "name": "모바일: 카드 33개 렌더",
+      "name": "모바일: 카드 35개 렌더",
       "ok": true,
-      "detail": "33"
+      "detail": "35"
     },
     {
       "name": "모바일: 그룹 4개",
@@ -61,14 +61,14 @@
       "detail": ""
     },
     {
-      "name": "모바일: 전체 표시 카드 33",
+      "name": "모바일: 전체 표시 카드 35",
       "ok": true,
-      "detail": "33"
+      "detail": "35"
     },
     {
       "name": "모바일: 결과 카운트",
       "ok": true,
-      "detail": "33개"
+      "detail": "35개"
     },
     {
       "name": "모바일: 가로 스크롤 없음",
@@ -76,9 +76,9 @@
       "detail": "[390, 390]"
     },
     {
-      "name": "모바일: 필터 fun → 카드 8",
+      "name": "모바일: 필터 fun → 카드 9",
       "ok": true,
-      "detail": "8"
+      "detail": "9"
     },
     {
       "name": "모바일: 필터 fun → 그룹 fun만",
@@ -88,7 +88,7 @@
     {
       "name": "모바일: 필터 fun → 카운트",
       "ok": true,
-      "detail": "8개"
+      "detail": "9개"
     },
     {
       "name": "모바일: 필터 fun → aria-selected",
@@ -131,9 +131,9 @@
       "detail": ""
     },
     {
-      "name": "모바일: 전체 보기 → 카드 33",
+      "name": "모바일: 전체 보기 → 카드 35",
       "ok": true,
-      "detail": "33"
+      "detail": "35"
     },
     {
       "name": "모바일: 검색어 초기화",
@@ -183,7 +183,7 @@
     {
       "name": "모바일: EN 토글 → 카운트",
       "ok": true,
-      "detail": "33 results"
+      "detail": "35 results"
     },
     {
       "name": "모바일: EN 토글 → placeholder",
@@ -221,9 +221,9 @@
       "detail": "[]"
     },
     {
-      "name": "데스크톱: 카드 33",
+      "name": "데스크톱: 카드 35",
       "ok": true,
-      "detail": "33"
+      "detail": "35"
     },
     {
       "name": "데스크톱: 그리드 4열(1120px 기준)",
@@ -271,14 +271,14 @@
       "detail": "[]"
     },
     {
-      "name": "/en/: 카드 33",
+      "name": "/en/: 카드 35",
       "ok": true,
       "detail": ""
     },
     {
       "name": "파일 index.html",
       "ok": true,
-      "detail": "61694"
+      "detail": "64985"
     },
     {
       "name": "파일 styles.css",
@@ -293,7 +293,7 @@
     {
       "name": "파일 en/index.html",
       "ok": true,
-      "detail": "60625"
+      "detail": "63875"
     },
     {
       "name": "파일 robots.txt",
@@ -313,7 +313,7 @@
     {
       "name": "파일 README.md",
       "ok": true,
-      "detail": "9582"
+      "detail": "10144"
     }
   ],
   "console": [],
@@ -446,6 +446,11 @@
         "cls": "card cat-fun"
       },
       {
+        "href": "https://saju.1yeol.com/",
+        "text": "🔮\n사주 1열 — 2027 신년운세\nNEW\n만세력 사주팔자·2027 정",
+        "cls": "card cat-fun"
+      },
+      {
         "href": "https://unit.1yeol.com/",
         "text": "🔄\n올인원 변환기\n환율·직구 사이즈·평수·요리 계량·시차까지 한 화면 ",
         "cls": "card cat-tools"
@@ -483,6 +488,11 @@
       {
         "href": "https://file.1yeol.com/",
         "text": "🗂️\n파일다이어트\n사진 용량 줄이기·PNG↔JPG 변환·PDF 합치기,",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://say.1yeol.com/",
+        "text": "💬\n딱말해 — 해지·거절 문장 조립기\nNEW\n무료체험 해지·구독 환불·",
         "cls": "card cat-tools"
       },
       {

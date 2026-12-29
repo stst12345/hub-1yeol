@@ -1,8 +1,9 @@
 # 모두의 도구함 (`hub.1yeol.com` 후보, 표시 이름은 중립 브랜드) — 쓰레드 `@o_fast82` 프로필 링크용 올인원 허브
 
 쓰레드 `@o_fast82` 프로필 방문자가 한 화면에서 **돈 되는 금융 정보(`krfinanceman.com`)**와
-**무료 웹서비스 27종 · 도움이 되는 블로그 7곳**으로 바로 이동하도록 만든 초경량 정적 허브 예요.
+**무료 웹서비스 28종 · 도움이 되는 블로그 7곳**으로 바로 이동하도록 만든 초경량 정적 허브 예요.
 
+> 2026-12-29 추가: `딱말해 — 해지·거절 문장 조립기`(say.1yeol.com, `생활·업무 도구`, NEW) 카드 1개 추가 → 카드 34→35개.
 > 2026-12-27 추가: `사주 1열 — 2027 신년운세`(saju.1yeol.com, `커뮤니티·테스트`, NEW) 카드 1개 추가 → 카드 33→34개.
 > 2026-12-26 추가: `병원비노트`(med.1yeol.com, `돈·금융·복지`, NEW) · `맞춤법·단어 퀴즈`(spell.1yeol.com, `커뮤니티·테스트`, NEW) 카드 2개 추가 → 카드 31→33개.
 
@@ -23,7 +24,7 @@
 
 ```
 work/hub-1yeol/
-├─ index.html        한국어 기본 페이지 (정적 링크 34개 + 상단 금융 추천 카드 2개)
+├─ index.html        한국어 기본 페이지 (정적 링크 35개 + 상단 금융 추천 카드 2개)
 ├─ en/index.html     English 기본 페이지 (같은 styles.css · app.js 공유)
 ├─ styles.css        디자인·반응형·다크 테마
 ├─ app.js            언어 토글 · 테마 · 카테고리 필터 · 검색 (의존성 0)
@@ -55,10 +56,10 @@ work/hub-1yeol/
    - **`금융 정보 전체 보기 → krfinanceman.com`** 풀폭 CTA 버튼
    - 시즌 보조 링크: `연말정산 간소화 자료 제출 모르면 손해!` (2026-01-05 글, 12월 시즌용)
 3. **디렉터리** — 제목 · 결과 수 · 검색 · 카테고리 탭 · 카테고리별 카드 그리드
-   - 탭: `전체 33` / `돈·금융·복지 10` / `커뮤니티·테스트 8` / `생활·업무 도구 8` / `도움이 되는 블로그 7`
+   - 탭: `전체 35` / `돈·금융·복지 10` / `커뮤니티·테스트 9` / `생활·업무 도구 9` / `도움이 되는 블로그 7`
    - `돈·금융·복지`: tax(**추천**), cheongyak, salary, rent, car, apt, welfare, biz, lotto, med(**NEW**)
-   - `커뮤니티·테스트`: sajang(**NEW**), pick, rank, room, type, play, grade, spell(**NEW**)
-   - `생활·업무 도구`: unit, focus, kw, pill, trend, text, qr, file
+   - `커뮤니티·테스트`: sajang(**NEW**), pick, rank, room, type, play, grade, spell(**NEW**), saju(**NEW**)
+   - `생활·업무 도구`: unit, focus, kw, pill, trend, text, qr, file, say(**NEW**)
    - `도움이 되는 블로그`: krfinanceman(**추천**), 01, 02, mukgomukgo, likelihood.tistory.com, v, b
    - 검색: 한/영 모두 매칭(예: `로또` → lotto, `lotto` → lotto, `세금 환급` → tax). 검색 중엔 자동으로 `전체` 탭으로 전환
 4. **푸터** — 태그라인 · Threads/krfinanceman 링크 · 제휴 고지 · © 2026 모두의 도구함 · AdSense 슬롯 안내 주석
