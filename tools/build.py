@@ -16,7 +16,7 @@ from urllib.parse import quote, urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://hub.1yeol.com"  # 배포 도메인 확정 시 이 값만 바꾸면 된다
-TODAY = "2026-12-29"
+TODAY = "2026-12-31"
 
 
 def e(s):
@@ -217,6 +217,12 @@ SITES = [
       "Build copy-ready Korean messages for cancellations, refunds, spam opt-outs and polite refusals",
       "해지 거절 문장 구독 환불 청약철회 수신거부 스팸 거절 문장 조립기 무료체험 cancel refund refusal message builder",
       "NEW", "NEW", badge_new=True),
+    S("docs", "tools", "📄", "https://docs.1yeol.com/",
+      "플레인닥스 — 무료 문서 생성기", "PlainDocs — Free Document Generator",
+      "청구서·사직서·ATS 이력서·임대차 부속서류를 PDF·워드로, 서버 전송 0",
+      "Invoice, resignation letter, ATS resume and lease addendum as PDF or Word — nothing uploaded",
+      "청구서 인보이스 사직서 이력서 ats 임대차 부속서류 영수증 pdf 워드 무료 양식 invoice resignation letter resume lease receipt template generator",
+      "NEW", "NEW", badge_new=True),
 
     # ---------------- 도움이 되는 블로그 ----------------
     S("krfinanceman", "blog", "📰", "https://krfinanceman.com/",
@@ -295,9 +301,9 @@ UI = {
         "brandName": "모두의 도구함",
         "siteName": "모두의 도구함",
         "metaTitle": "모두의 도구함 — 무료 도구 & 돈 되는 금융 정보 | @o_fast82",
-        "metaDesc": "연말정산·청약·대출 계산기부터 커뮤니티·게임·업무 도구까지, 직접 만든 무료 웹서비스 28종과 krfinanceman 금융 정보를 한 화면에 모았어요. 가입·설치 없이 무료.",
+        "metaDesc": "연말정산·청약·대출 계산기부터 커뮤니티·게임·업무 도구까지, 직접 만든 무료 웹서비스 29종과 krfinanceman 금융 정보를 한 화면에 모았어요. 가입·설치 없이 무료.",
         "ogTitle": "모두의 도구함 — 무료 도구 & 돈 되는 금융 정보",
-        "ogDesc": "무료 계산기·커뮤니티·업무 도구 28종과 돈 되는 금융 정보를 한 곳에. @o_fast82가 직접 만든 무료 서비스 모음.",
+        "ogDesc": "무료 계산기·커뮤니티·업무 도구 29종과 돈 되는 금융 정보를 한 곳에. @o_fast82가 직접 만든 무료 서비스 모음.",
         "ogLocale": "ko_KR", "ogLocaleAlt": "en_US",
         "skip": "본문 바로가기",
         "brandAria": "모두의 도구함 홈",
@@ -309,14 +315,14 @@ UI = {
         "threadsAria": "Threads @o_fast82 프로필 열기 (새 창)",
         "heroEyebrow": "Threads @o_fast82",
         "heroTitle": "무료 도구 & 돈 되는 금융 정보",
-        "heroSub": "세금·대출·청약 계산기부터 커뮤니티·게임·업무 도구까지, 직접 만든 무료 웹서비스 28종과 금융 정보를 한 곳에 모았어요. 가입·설치 없이 바로 쓸 수 있어요.",
+        "heroSub": "세금·대출·청약 계산기부터 커뮤니티·게임·업무 도구까지, 직접 만든 무료 웹서비스 29종과 금융 정보를 한 곳에 모았어요. 가입·설치 없이 바로 쓸 수 있어요.",
         "finLabel": "1순위 추천 · 돈 되는 금융 정보",
         "finAllTitle": "금융 정보 전체 보기",
         "finAllSub": "대출·세금·보험·지원금 — krfinanceman.com",
         "finAllBtn": "바로가기 →",
         "finAllAria": "krfinanceman.com 금융 정보 전체 보기 (새 창)",
         "finQuickLabel": "함께 보면 좋은 글",
-        "dirTitle": "무료 웹서비스 28종 + 도움이 되는 블로그 7곳",
+        "dirTitle": "무료 웹서비스 29종 + 도움이 되는 블로그 7곳",
         "dirSub": "검색하거나 카테고리로 골라보세요. 전부 무료로 바로 쓸 수 있어요.",
         "searchPlaceholder": "검색: 세금, 청약, 로또, QR…",
         "searchAria": "웹서비스 검색",
@@ -336,9 +342,9 @@ UI = {
         "brandName": "Tool Hub",
         "siteName": "Tool Hub",
         "metaTitle": "Tool Hub — Free Tools & Money-Smart Finance | @o_fast82",
-        "metaDesc": "28 free web tools — tax, loan and housing calculators, communities, mini games and everyday utilities — plus money guides for Korea, all in one place. No sign-up needed.",
+        "metaDesc": "29 free web tools — tax, loan and housing calculators, communities, mini games and everyday utilities — plus money guides for Korea, all in one place. No sign-up needed.",
         "ogTitle": "Tool Hub — Free Tools & Money-Smart Finance",
-        "ogDesc": "28 free web tools and money guides for Korea in one place — calculators, communities, games and everyday utilities built by @o_fast82.",
+        "ogDesc": "29 free web tools and money guides for Korea in one place — calculators, communities, games and everyday utilities built by @o_fast82.",
         "ogLocale": "en_US", "ogLocaleAlt": "ko_KR",
         "skip": "Skip to content",
         "brandAria": "Tool Hub home",
@@ -350,14 +356,14 @@ UI = {
         "threadsAria": "Open the Threads profile @o_fast82 (new window)",
         "heroEyebrow": "Threads @o_fast82",
         "heroTitle": "Free Tools & Money-Smart Finance",
-        "heroSub": "28 free web tools I built myself — tax, loan and housing calculators, communities, mini games and everyday utilities — plus Korea's money guides, all in one place. No sign-up, no install.",
+        "heroSub": "29 free web tools I built myself — tax, loan and housing calculators, communities, mini games and everyday utilities — plus Korea's money guides, all in one place. No sign-up, no install.",
         "finLabel": "Top pick · Money-smart finance",
         "finAllTitle": "Browse all finance guides",
         "finAllSub": "Loans, taxes, insurance, grants — krfinanceman.com",
         "finAllBtn": "Open →",
         "finAllAria": "Browse all finance guides on krfinanceman.com (new window)",
         "finQuickLabel": "Worth a read",
-        "dirTitle": "28 free web tools + 7 helpful blogs",
+        "dirTitle": "29 free web tools + 7 helpful blogs",
         "dirSub": "Search or browse by category. Everything is free and ready to use.",
         "searchPlaceholder": "Search: tax, lottery, QR…",
         "searchAria": "Search web services",

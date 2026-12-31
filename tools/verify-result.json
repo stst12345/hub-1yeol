@@ -43,7 +43,7 @@
     {
       "name": "모바일: 카드 링크 *.1yeol.com 33개 유지",
       "ok": true,
-      "detail": "33"
+      "detail": "34"
     },
     {
       "name": "모바일: og:site_name",
@@ -51,9 +51,9 @@
       "detail": "모두의 도구함"
     },
     {
-      "name": "모바일: 카드 35개 렌더",
+      "name": "모바일: 카드 36개 렌더",
       "ok": true,
-      "detail": "35"
+      "detail": "36"
     },
     {
       "name": "모바일: 그룹 4개",
@@ -61,14 +61,14 @@
       "detail": ""
     },
     {
-      "name": "모바일: 전체 표시 카드 35",
+      "name": "모바일: 전체 표시 카드 36",
       "ok": true,
-      "detail": "35"
+      "detail": "36"
     },
     {
       "name": "모바일: 결과 카운트",
       "ok": true,
-      "detail": "35개"
+      "detail": "36개"
     },
     {
       "name": "모바일: 가로 스크롤 없음",
@@ -131,9 +131,9 @@
       "detail": ""
     },
     {
-      "name": "모바일: 전체 보기 → 카드 35",
+      "name": "모바일: 전체 보기 → 카드 36",
       "ok": true,
-      "detail": "35"
+      "detail": "36"
     },
     {
       "name": "모바일: 검색어 초기화",
@@ -183,7 +183,7 @@
     {
       "name": "모바일: EN 토글 → 카운트",
       "ok": true,
-      "detail": "35 results"
+      "detail": "36 results"
     },
     {
       "name": "모바일: EN 토글 → placeholder",
@@ -221,9 +221,9 @@
       "detail": "[]"
     },
     {
-      "name": "데스크톱: 카드 35",
+      "name": "데스크톱: 카드 36",
       "ok": true,
-      "detail": "35"
+      "detail": "36"
     },
     {
       "name": "데스크톱: 그리드 4열(1120px 기준)",
@@ -271,14 +271,14 @@
       "detail": "[]"
     },
     {
-      "name": "/en/: 카드 35",
+      "name": "/en/: 카드 36",
       "ok": true,
       "detail": ""
     },
     {
       "name": "파일 index.html",
       "ok": true,
-      "detail": "64985"
+      "detail": "66641"
     },
     {
       "name": "파일 styles.css",
@@ -293,7 +293,7 @@
     {
       "name": "파일 en/index.html",
       "ok": true,
-      "detail": "63875"
+      "detail": "65512"
     },
     {
       "name": "파일 robots.txt",
@@ -493,6 +493,11 @@
       {
         "href": "https://say.1yeol.com/",
         "text": "💬\n딱말해 — 해지·거절 문장 조립기\nNEW\n무료체험 해지·구독 환불·",
+        "cls": "card cat-tools"
+      },
+      {
+        "href": "https://docs.1yeol.com/",
+        "text": "📄\n플레인닥스 — 무료 문서 생성기\nNEW\n청구서·사직서·ATS 이력서",
         "cls": "card cat-tools"
       },
       {
